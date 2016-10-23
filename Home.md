@@ -11,7 +11,7 @@
 
 * Язык программирования: Kotlin (https://kotlinlang.org/)
 * UI Framework: TornadoFX (https://github.com/edvin/tornadofx)
-* Дополнительные визуальные компоненты ControlsFX (fxexperience.com/controlsfx/features/)
+* Дополнительные визуальные компоненты ControlsFX (http://fxexperience.com/controlsfx/features/)
 * База данных: CouchDB (http://couchdb.apache.org/). 
 * Встроенная версия для настольного приложения и для телефона: Couchbase lite (http://developer.couchbase.com/documentation/mobile/1.3/installation/java/index.html)
 * Для веб версии (если будет) PouchDB (https://pouchdb.com/)
